@@ -2040,3 +2040,36 @@ footer {
         margin-top: 100px;  
     }
 }
+
+/* Internships section */
+#experience { padding-bottom: 0; }
+
+.exp-card {
+  width: 100%;
+  padding: 40px;
+  border-radius: 30px;
+  border: 1px solid var(--tech-stack-box-border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition-duration: .3s;
+}
+.exp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.exp-role { color: var(--color-white); font-size: 2.6rem; font-weight: 700; }
+.exp-date { color: gray; font-size: 1.5rem; font-family: fira code; }
+.exp-company { color: var(--color-light-blue); font-size: 1.8rem; font-weight: 500; }
+.exp-desc { color: gray; font-size: 1.6rem; }
+.exp-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+.exp-tags span {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 1.3rem;
+  color: var(--color-white);
+  border: 1px solid var(--tech-stack-box-border-color);
+}
